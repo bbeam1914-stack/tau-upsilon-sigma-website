@@ -241,3 +241,18 @@
 .welcome-grid .bar-button{margin-left:auto;margin-right:auto}
 .events-main .event-row>div>.bar-button{font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:400;line-height:normal;text-transform:none}
 .gallery-event[id],.gallery-copy h2[id]{scroll-margin-top:85px}
+
+
+/* Approved December 2026 chapter portrait layouts */
+body.chapter-photo-layout .site-header{position:absolute;background:#171717}
+body.chapter-photo-layout .site-header.scrolled{position:fixed}
+body.chapter-photo-layout main{padding-top:62px}
+.chapter-photo-layout .approved-hero,.chapter-photo-layout .membership-hero{display:block;height:auto;min-height:0;background:#153657;color:#fff;text-align:center;overflow:hidden}
+.chapter-photo-layout .chapter-hero-photo{display:block;width:100%;height:auto;margin:0 auto}
+.chapter-photo-layout .membership-hero .chapter-hero-photo{width:calc(100% - 32px)}
+.chapter-photo-layout .approved-title,.chapter-photo-layout .membership-title{margin:0;padding:22px 20px 26px;text-shadow:none}
+.chapter-photo-layout .approved-title h1,.chapter-photo-layout .membership-title h1{font-size:clamp(28px,3.1vw,48px);margin:0 0 10px}
+.chapter-photo-layout .approved-title p,.chapter-photo-layout .membership-title p{font-size:clamp(18px,1.6vw,25px);margin:0}
+.chapter-photo-layout .membership-title em{display:block;margin-top:10px}
+.about-who>img.chapter-group-photo{height:auto;object-fit:contain}
+@media(max-width:1000px){body.chapter-photo-layout main{padding-top:60px}.chapter-photo-layout .membership-hero .chapter-hero-photo{width:100%}.chapter-photo-layout .approved-title,.chapter-photo-layout .membership-title{padding:20px 16px 24px}}
