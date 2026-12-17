@@ -256,3 +256,6 @@ body.chapter-photo-layout main{padding-top:62px}
 .chapter-photo-layout .membership-title em{display:block;margin-top:10px}
 .about-who>img.chapter-group-photo{height:auto;object-fit:contain}
 @media(max-width:1000px){body.chapter-photo-layout main{padding-top:60px}.chapter-photo-layout .membership-hero .chapter-hero-photo{width:100%}.chapter-photo-layout .approved-title,.chapter-photo-layout .membership-title{padding:20px 16px 24px}}
+
+/* About page aligned with chapter identity heroes; preserve every face */
+.chapter-photo-layout .about-chapter-hero .chapter-hero-photo{aspect-ratio:2 / 1;object-fit:cover;object-position:center top}
