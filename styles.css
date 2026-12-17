@@ -249,7 +249,7 @@ body.chapter-photo-layout .site-header.scrolled{position:fixed}
 body.chapter-photo-layout main{padding-top:62px}
 .chapter-photo-layout .approved-hero,.chapter-photo-layout .membership-hero{display:block;height:auto;min-height:0;background:#153657;color:#fff;text-align:center;overflow:hidden}
 .chapter-photo-layout .chapter-hero-photo{display:block;width:100%;height:auto;margin:0 auto}
-.chapter-photo-layout .membership-hero .chapter-hero-photo{width:calc(100% - 32px)}
+.chapter-photo-layout .membership-hero .chapter-hero-photo{width:100%}
 .chapter-photo-layout .approved-title,.chapter-photo-layout .membership-title{margin:0;padding:22px 20px 26px;text-shadow:none}
 .chapter-photo-layout .approved-title h1,.chapter-photo-layout .membership-title h1{font-size:clamp(28px,3.1vw,48px);margin:0 0 10px}
 .chapter-photo-layout .approved-title p,.chapter-photo-layout .membership-title p{font-size:clamp(18px,1.6vw,25px);margin:0}
