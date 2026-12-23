@@ -17,6 +17,14 @@
     "pastSummary": "This scheduled event has ended. Event information is retained for reference."
   },
   {
+    "id": "mlk-day-2027",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "homeHtml": "<article><h4>JAN 18, 2027</h4><h3>Dr. Martin Luther King Jr. Celebration</h3><strong>11:00 AM • Orange Park, Florida</strong><p>Join the Brothers of Tau Upsilon Sigma as we honor the life and legacy of Dr. Martin Luther King Jr. at Saint James AME Church’s annual MLK Celebration.</p><p><a href=\"events.html#mlk-day-2027\">Event details</a></p></article>",
+    "eventHtml": "<article class=\"event-row\" id=\"mlk-day-2027\"><img src=\"assets/events/2027/mlk-day/flyer.webp\" alt=\"2027 Dr. Martin Luther King Jr. Celebration flyer for Saint James AME Church\"><div><h3>Dr. Martin Luther King Jr. Celebration</h3><h4>Monday, January 18, 2027 | 11:00 AM</h4><p>Join the Brothers of Tau Upsilon Sigma as we honor the life and legacy of Dr. Martin Luther King Jr. at Saint James AME Church’s annual MLK Celebration.</p><p><strong>Theme:</strong> Where Do We Go From Here: Community or Chaos</p><p><strong>Guest Speaker:</strong> Rev. Dr. Willie Barnes, Saint Paul AME Church</p><p><strong>Location:</strong> Saint James AME Church • 535 McIntosh Avenue, Orange Park, Florida</p><a class=\"bar-button\" href=\"https://www.google.com/maps/dir/?api=1&amp;destination=535%20McIntosh%20Avenue%2C%20Orange%20Park%2C%20FL\" target=\"_blank\" rel=\"noopener noreferrer\">GET DIRECTIONS</a></div></article>",
+    "pastSummary": "This scheduled celebration has ended. Event information is retained for reference."
+  },
+  {
     "id": "state-conference-2027",
     "start": "2027-01-29",
     "end": "2027-01-31",
